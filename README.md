@@ -10,15 +10,20 @@ Trabalhos computacionais da disciplina **Processos Estocásticos**
 
 ## Conteúdo
 
-| Trabalho | Notebook | Executar |
-|---|---|---|
-| **3º Trabalho Computacional** — sinal periódico + AWGN, FAC, DEP e filtragem passa-baixa | [`03_TC3/`](03_TC3/TC3_ProcessosEstocasticos.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Guilherme99/processos-estocastico/blob/main/03_TC3/TC3_ProcessosEstocasticos.ipynb) |
-| Tutorial: simulação de processos AR(p) e estimação por Yule-Walker | [`01_tutorial_ARp/`](01_tutorial_ARp/Tutorial_AR2_YuleWalker.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Guilherme99/processos-estocastico/blob/main/01_tutorial_ARp/Tutorial_AR2_YuleWalker.ipynb) |
-| Tutorial: filtragem passa-baixa de sinais de áudio | [`02_tutorial_filtragem/`](02_tutorial_filtragem/Tutorial_Filtragem_PassaBaixa.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Guilherme99/processos-estocastico/blob/main/02_tutorial_filtragem/Tutorial_Filtragem_PassaBaixa.ipynb) |
+| Trabalho | Notebook | PDF | Executar |
+|---|---|---|---|
+| **3º Trabalho Computacional** — sinal periódico + AWGN, FAC, DEP e filtragem passa-baixa | [`03_TC3/`](03_TC3/TC3_ProcessosEstocasticos.ipynb) | [PDF](03_TC3/TC3_ProcessosEstocasticos.pdf) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Guilherme99/processos-estocastico/blob/main/03_TC3/TC3_ProcessosEstocasticos.ipynb) |
+| Tutorial: simulação de processos AR(p) e estimação por Yule-Walker | [`01_tutorial_ARp/`](01_tutorial_ARp/Tutorial_AR2_YuleWalker.ipynb) | [PDF](01_tutorial_ARp/Tutorial_AR2_YuleWalker.pdf) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Guilherme99/processos-estocastico/blob/main/01_tutorial_ARp/Tutorial_AR2_YuleWalker.ipynb) |
+| Tutorial: filtragem passa-baixa de sinais de áudio | [`02_tutorial_filtragem/`](02_tutorial_filtragem/Tutorial_Filtragem_PassaBaixa.ipynb) | [PDF](02_tutorial_filtragem/Tutorial_Filtragem_PassaBaixa.pdf) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Guilherme99/processos-estocastico/blob/main/02_tutorial_filtragem/Tutorial_Filtragem_PassaBaixa.ipynb) |
 
 Os três notebooks estão **executados e com as saídas salvas**: o GitHub renderiza cada um
 por completo, com figuras e resultados numéricos, sem necessidade de executar nada para a
 leitura. Para reexecutar, basta clicar no selo do Colab.
+
+A versão em PDF de cada relatório (gerada a partir do próprio notebook, com código,
+figuras e discussão) está na mesma pasta do notebook correspondente. Nos PDFs, os
+reprodutores de áudio aparecem como uma nota: os arquivos `.wav` ficam nas pastas de
+saída deste repositório.
 
 ---
 
