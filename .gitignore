@@ -1,0 +1,14 @@
+# Material didático da disciplina (disponível no SIGAA) — não redistribuído aqui
+/*.pdf
+/*.zip
+**/codigo_base/
+
+# Arquivo de áudio bruto solto na raiz (a cópia versionada está em
+# 02_tutorial_filtragem/audio/)
+/*.ogg
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
