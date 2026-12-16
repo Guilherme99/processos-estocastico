@@ -69,7 +69,8 @@ na execução:
 ├── Q2_1_sinal_ruidoso/               fig_2_1_sinal_ruidoso.png
 ├── Q2_2_audios/                      01_sinal_sem_ruido.wav
 │                                     02_sinal_com_ruido.wav
-├── Q2_3_filtragem/                   03_filtrado_media_movel.wav
+├── Q2_3_filtragem/                   03a_media_movel_L1_degenerado.wav
+│                                     03b_media_movel_L3.wav
 │                                     04_filtrado_butterworth_pb.wav
 │                                     05_filtrado_passa_faixa.wav
 │                                     fig_2_3a_busca_hiperparametros.png
